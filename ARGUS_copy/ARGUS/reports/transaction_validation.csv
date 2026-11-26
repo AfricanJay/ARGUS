@@ -1,0 +1,13 @@
+metric,value
+total_transaction_rows,2595732.0
+unique_households,2500.0
+unique_baskets,276484.0
+unique_products,92339.0
+total_sales_value,8057463.08
+negative_sales_rows,0.0
+zero_sales_rows,18850.0
+negative_quantity_rows,0.0
+unmatched_product_rows,0.0
+multi_household_baskets,0.0
+multi_day_baskets,0.0
+multi_store_baskets,0.0

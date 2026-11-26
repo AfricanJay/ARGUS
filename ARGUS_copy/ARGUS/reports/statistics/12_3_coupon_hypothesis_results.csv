@@ -1,0 +1,2 @@
+eligible_households,mean_coupon_basket,mean_no_coupon_basket,mean_difference,median_difference,paired_t_statistic,paired_t_p_value,wilcoxon_statistic,wilcoxon_p_value,cohens_dz,ci_lower,ci_upper,bootstrap_ci_lower,bootstrap_ci_upper
+1858,63.340975393889586,30.97805669325987,32.36291870062971,24.536796048303092,38.09518152952365,3.9065023575118655e-235,94192.0,1.3628941848461351e-242,0.8837861524578766,30.696788710873626,34.0290486903858,30.697778475052203,34.01594524889481

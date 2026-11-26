@@ -1,0 +1,78 @@
+ARGUS — PHASE 12 STATISTICAL REPORT
+
+Households analyzed: 2,500
+Eligible paired households: 1,858
+
+STATISTICAL RESULTS
+section                          analysis                     metric         value
+   12.0                            Sample                 households  2.500000e+03
+   12.0                            Sample          paired_households  1.858000e+03
+   12.4                        Chi-square                       chi2  3.671455e+02
+   12.4                        Chi-square                    p_value  3.556296e-77
+   12.4                        Chi-square            degrees_freedom  5.000000e+00
+   12.4                        Chi-square                  cramers_v  3.832208e-01
+   12.4                        Chi-square minimum_expected_frequency  4.185840e+01
+   12.5                          age_desc                    anova_f  4.667121e+00
+   12.5                          age_desc                    anova_p  3.312454e-04
+   12.5                          age_desc                  kruskal_h  2.207662e+01
+   12.5                          age_desc                  kruskal_p  5.063259e-04
+   12.6                          age_desc                eta_squared  2.851593e-02
+   12.5                          age_desc                sample_size  8.010000e+02
+   12.5                       income_desc                    anova_f  8.966894e+00
+   12.5                       income_desc                    anova_p  4.482668e-14
+   12.5                       income_desc                  kruskal_h  6.109729e+01
+   12.5                       income_desc                  kruskal_p  2.245574e-09
+   12.6                       income_desc                eta_squared  1.025176e-01
+   12.5                       income_desc                sample_size  7.960000e+02
+   12.5               household_size_desc                    anova_f  4.341956e+00
+   12.5               household_size_desc                    anova_p  1.765363e-03
+   12.5               household_size_desc                  kruskal_h  1.253406e+01
+   12.5               household_size_desc                  kruskal_p  1.379180e-02
+   12.6               household_size_desc                eta_squared  2.135298e-02
+   12.5               household_size_desc                sample_size  8.010000e+02
+   12.5               marital_status_code                    anova_f  5.850285e+00
+   12.5               marital_status_code                    anova_p  3.004000e-03
+   12.5               marital_status_code                  kruskal_h  9.803558e+00
+   12.5               marital_status_code                  kruskal_p  7.433346e-03
+   12.6               marital_status_code                eta_squared  1.445049e-02
+   12.5               marital_status_code                sample_size  8.010000e+02
+   12.6                 Coupon comparison                  cohens_dz  8.837862e-01
+   12.7                         Bootstrap            mean_difference  3.236292e+01
+   12.7                         Bootstrap                   ci_lower  3.069575e+01
+   12.7                         Bootstrap                   ci_upper  3.402318e+01
+   12.8                        Regression                  r_squared  1.097248e-01
+   12.8                        Regression         adjusted_r_squared  1.086548e-01
+   12.8                        Regression                sample_size  2.500000e+03
+   12.8            Coefficient: Intercept                   estimate  3.123379e+00
+   12.8            Coefficient: Intercept                    p_value 1.386508e-173
+   12.8  Coefficient: coupon_basket_share                   estimate  2.388531e+00
+   12.8  Coefficient: coupon_basket_share                    p_value  1.006948e-50
+   12.8     Coefficient: log_basket_count                   estimate -6.856773e-02
+   12.8     Coefficient: log_basket_count                    p_value  3.887219e-07
+   12.8 Coefficient: observed_tenure_days                   estimate  5.153740e-04
+   12.8 Coefficient: observed_tenure_days                    p_value  6.886015e-03
+   12.9                     Breusch-Pagan               lm_statistic  1.970020e+01
+   12.9                     Breusch-Pagan                    p_value  1.958396e-04
+   12.3                Coupon paired test        eligible_households  1.858000e+03
+   12.3                Coupon paired test         mean_coupon_basket  6.334098e+01
+   12.3                Coupon paired test      mean_no_coupon_basket  3.097806e+01
+   12.3                Coupon paired test            mean_difference  3.236292e+01
+   12.3                Coupon paired test          median_difference  2.453680e+01
+   12.3                Coupon paired test         paired_t_statistic  3.809518e+01
+   12.3                Coupon paired test           paired_t_p_value 3.906502e-235
+   12.3                Coupon paired test         wilcoxon_statistic  9.419200e+04
+   12.3                Coupon paired test           wilcoxon_p_value 1.362894e-242
+   12.3                Coupon paired test                  cohens_dz  8.837862e-01
+   12.3                Coupon paired test                   ci_lower  3.069679e+01
+   12.3                Coupon paired test                   ci_upper  3.402905e+01
+   12.3                Coupon paired test         bootstrap_ci_lower  3.069778e+01
+   12.3                Coupon paired test         bootstrap_ci_upper  3.401595e+01
+
+NOTES AND LIMITATIONS
+
+Statistical significance does not imply causation.
+Coupon usage and campaign exposure are observational.
+Demographic coverage is limited to available records.
+Multiple exploratory tests were performed.
+P-values are not adjusted for multiple comparisons.
+Results may not generalize beyond the observed panel.

@@ -1,0 +1,63 @@
+section,analysis,metric,value
+12.0,Sample,households,2500.0
+12.0,Sample,paired_households,1858.0
+12.4,Chi-square,chi2,367.1454521828821
+12.4,Chi-square,p_value,3.5562959307578115e-77
+12.4,Chi-square,degrees_freedom,5.0
+12.4,Chi-square,cramers_v,0.38322079911345214
+12.4,Chi-square,minimum_expected_frequency,41.8584
+12.5,age_desc,anova_f,4.6671205585429645
+12.5,age_desc,anova_p,0.0003312454204487422
+12.5,age_desc,kruskal_h,22.07661872688137
+12.5,age_desc,kruskal_p,0.0005063259206590441
+12.6,age_desc,eta_squared,0.02851593247694221
+12.5,age_desc,sample_size,801.0
+12.5,income_desc,anova_f,8.96689382698461
+12.5,income_desc,anova_p,4.48266817190384e-14
+12.5,income_desc,kruskal_h,61.09729224651614
+12.5,income_desc,kruskal_p,2.2455735312607138e-09
+12.6,income_desc,eta_squared,0.10251757476059141
+12.5,income_desc,sample_size,796.0
+12.5,household_size_desc,anova_f,4.341955980739945
+12.5,household_size_desc,anova_p,0.001765362959232993
+12.5,household_size_desc,kruskal_h,12.53405709737511
+12.5,household_size_desc,kruskal_p,0.013791799969706661
+12.6,household_size_desc,eta_squared,0.0213529763682966
+12.5,household_size_desc,sample_size,801.0
+12.5,marital_status_code,anova_f,5.850285442588289
+12.5,marital_status_code,anova_p,0.003003999824316074
+12.5,marital_status_code,kruskal_h,9.803558487663917
+12.5,marital_status_code,kruskal_p,0.0074333455637948615
+12.6,marital_status_code,eta_squared,0.014450491090040039
+12.5,marital_status_code,sample_size,801.0
+12.6,Coupon comparison,cohens_dz,0.8837861524578766
+12.7,Bootstrap,mean_difference,32.36291870062971
+12.7,Bootstrap,ci_lower,30.695751568301752
+12.7,Bootstrap,ci_upper,34.02318440542492
+12.8,Regression,r_squared,0.1097248399660603
+12.8,Regression,adjusted_r_squared,0.10865479770640407
+12.8,Regression,sample_size,2500.0
+12.8,Coefficient: Intercept,estimate,3.1233785992637912
+12.8,Coefficient: Intercept,p_value,1.3865076153802252e-173
+12.8,Coefficient: coupon_basket_share,estimate,2.388530596818053
+12.8,Coefficient: coupon_basket_share,p_value,1.0069481430781286e-50
+12.8,Coefficient: log_basket_count,estimate,-0.06856772814521392
+12.8,Coefficient: log_basket_count,p_value,3.8872189127360136e-07
+12.8,Coefficient: observed_tenure_days,estimate,0.0005153739785414399
+12.8,Coefficient: observed_tenure_days,p_value,0.006886015110678669
+12.9,Breusch-Pagan,lm_statistic,19.700200063580418
+12.9,Breusch-Pagan,p_value,0.0001958395831735596
+12.3,Coupon paired test,eligible_households,1858.0
+12.3,Coupon paired test,mean_coupon_basket,63.34097539388959
+12.3,Coupon paired test,mean_no_coupon_basket,30.97805669325987
+12.3,Coupon paired test,mean_difference,32.36291870062971
+12.3,Coupon paired test,median_difference,24.53679604830309
+12.3,Coupon paired test,paired_t_statistic,38.09518152952365
+12.3,Coupon paired test,paired_t_p_value,3.9065023575118655e-235
+12.3,Coupon paired test,wilcoxon_statistic,94192.0
+12.3,Coupon paired test,wilcoxon_p_value,1.3628941848461351e-242
+12.3,Coupon paired test,cohens_dz,0.8837861524578766
+12.3,Coupon paired test,ci_lower,30.696788710873623
+12.3,Coupon paired test,ci_upper,34.0290486903858
+12.3,Coupon paired test,bootstrap_ci_lower,30.697778475052203
+12.3,Coupon paired test,bootstrap_ci_upper,34.01594524889481

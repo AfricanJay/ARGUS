@@ -1,0 +1,29 @@
+                            OLS Regression Results                            
+==============================================================================
+Dep. Variable:         log_avg_basket   R-squared:                       0.110
+Model:                            OLS   Adj. R-squared:                  0.109
+Method:                 Least Squares   F-statistic:                     78.59
+Date:                Tue, 17 Nov 2026   Prob (F-statistic):           1.41e-48
+Time:                        04:43:47   Log-Likelihood:                -2084.8
+No. Observations:                2500   AIC:                             4178.
+Df Residuals:                    2496   BIC:                             4201.
+Df Model:                           3                                         
+Covariance Type:                  HC3                                         
+========================================================================================
+                           coef    std err          z      P>|z|      [0.025      0.975]
+----------------------------------------------------------------------------------------
+Intercept                3.1234      0.111     28.088      0.000       2.905       3.341
+coupon_basket_share      2.3885      0.159     14.979      0.000       2.076       2.701
+log_basket_count        -0.0686      0.014     -5.074      0.000      -0.095      -0.042
+observed_tenure_days     0.0005      0.000      2.702      0.007       0.000       0.001
+==============================================================================
+Omnibus:                       60.907   Durbin-Watson:                   2.036
+Prob(Omnibus):                  0.000   Jarque-Bera (JB):               68.677
+Skew:                          -0.344   Prob(JB):                     1.22e-15
+Kurtosis:                       3.430   Cond. No.                     7.86e+03
+==============================================================================
+
+Notes:
+[1] Standard Errors are heteroscedasticity robust (HC3)
+[2] The condition number is large, 7.86e+03. This might indicate that there are
+strong multicollinearity or other numerical problems.

@@ -1,0 +1,56 @@
+ARGUS — PHASE 14 MACHINE LEARNING REPORT
+
+BUSINESS OBJECTIVE
+Predict households with no purchases in the next four weeks.
+
+DATASET
+Unique households: 2,500
+Prediction observations: 54,764
+Training observations: 29,782
+Validation observations: 12,489
+Testing observations: 12,493
+Training inactivity rate: 20.74%
+Validation inactivity rate: 19.43%
+Testing inactivity rate: 18.79%
+
+VALIDATION MODEL COMPARISON
+              model  validation_pr_auc  validation_roc_auc  validation_brier
+  Gradient Boosting             0.6321              0.8814            0.1031
+Logistic Regression             0.6318              0.8797            0.1042
+      Random Forest             0.6279              0.8786            0.1047
+
+SELECTED MODEL: Gradient Boosting
+
+FINAL TEST PERFORMANCE
+            model  accuracy  precision  recall     f1  roc_auc  pr_auc  brier_score
+Gradient Boosting    0.8535     0.6499  0.4776 0.5506   0.8821  0.6193       0.1015
+
+OUTREACH PERFORMANCE
+ cutoff_week  households  contacted  precision_at_k  recall_at_k  lift_at_k
+          80        2498        200           0.765       0.3248     4.0573
+          84        2498        200           0.700       0.3132     3.9119
+          88        2499        200           0.775       0.3256     4.0688
+          92        2499        200           0.680       0.2822     3.5256
+          96        2499        200           0.740       0.3142     3.9262
+
+TOP PREDICTIVE FEATURES
+            feature  importance_mean  importance_std
+    active_weeks_8w           0.0937          0.0023
+      recency_weeks           0.0172          0.0012
+         baskets_8w           0.0085          0.0006
+        products_8w           0.0036          0.0004
+     spend_later_4w           0.0015          0.0002
+avg_basket_value_8w           0.0004          0.0002
+  coupon_baskets_8w           0.0003          0.0003
+    coupon_share_8w           0.0001          0.0000
+       tenure_weeks           0.0000          0.0000
+         revenue_8w           0.0000          0.0001
+
+LIMITATIONS
+- I used historical transactions rather than experimental data.
+- I evaluated future periods using chronological splits.
+- Some households appear in multiple prediction snapshots.
+- The model predicts inactivity, not response to retention offers.
+- I used a fixed 0.50 classification threshold.
+- I have not established causal relationships.
+- Real deployment would require monitoring and retraining.

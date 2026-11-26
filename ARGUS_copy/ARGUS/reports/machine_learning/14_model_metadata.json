@@ -1,0 +1,22 @@
+{
+  "selected_model": "Gradient Boosting",
+  "features": [
+    "baskets_8w",
+    "revenue_8w",
+    "products_8w",
+    "coupon_baskets_8w",
+    "active_weeks_8w",
+    "spend_earlier_4w",
+    "spend_later_4w",
+    "spend_change_4w",
+    "recency_weeks",
+    "tenure_weeks",
+    "avg_basket_value_8w",
+    "coupon_share_8w"
+  ],
+  "observation_weeks": 8,
+  "prediction_weeks": 4,
+  "classification_threshold": 0.5,
+  "outreach_capacity": 200,
+  "random_state": 42
+}

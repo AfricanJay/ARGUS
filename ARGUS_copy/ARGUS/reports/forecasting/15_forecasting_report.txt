@@ -1,0 +1,47 @@
+ARGUS — PHASE 15 TIME-SERIES FORECASTING REPORT
+
+BUSINESS OBJECTIVE
+Forecast weekly retail revenue for the next eight weeks.
+
+HISTORICAL DATA
+Observed weeks: 102
+First relative week: 1
+Last relative week: 102
+Historical total revenue: $8,057,463.08
+Average weekly revenue: $78,994.74
+
+BACKTEST MODEL COMPARISON
+                model  backtest_origins     mae    rmse  wape_pct     bias
+       Moving Average                 9 4567.75 5721.24      5.13 -1102.53
+Exponential Smoothing                 9 5381.47 6647.69      6.06   721.99
+               SARIMA                 9 6351.37 7583.56      7.20  1618.08
+                Naive                 9 6454.61 7697.20      7.31  1368.65
+
+SELECTED MODEL: Moving Average
+
+FINAL EIGHT-WEEK TEST PERFORMANCE
+MAE: $8,030.34
+RMSE: $9,995.49
+WAPE: 8.99%
+Forecast bias: $5,191.04
+
+FUTURE EIGHT-WEEK FORECAST
+ week_no  forecast_revenue  lower_95  upper_95
+     103          87700.72  83655.51  97754.33
+     104          87700.72  76260.17  89729.37
+     105          87700.72  82865.46  96572.45
+     106          87700.72  85386.58  95899.73
+     107          87700.72  83475.35  98865.38
+     108          87700.72  77664.14  93143.97
+     109          87700.72  81131.96  97104.67
+     110          87700.72  83751.55 110898.94
+
+Total projected revenue: $701,605.80
+
+LIMITATIONS
+- Forecasts use relative weeks rather than calendar dates.
+- The dataset contains a limited historical time series.
+- No external economic or promotional predictors were used.
+- Future revenue estimates assume broadly similar conditions.
+- Prediction intervals are approximate and not coverage-calibrated.
+- Forecasting accuracy may deteriorate during structural changes.

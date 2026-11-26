@@ -1,0 +1,16 @@
+check,status,details
+Transaction row count,PASS,"Raw: 2,595,732; Clean: 2,595,732"
+Product row count,PASS,"Raw: 92,353; Clean: 92,353"
+Revenue preservation,PASS,"Raw: $8,057,463.08; Clean: $8,057,463.08"
+Unique product identifiers,PASS,PRODUCT_ID must be unique in the product catalog
+Transaction product matching,PASS,Every transaction must reference a known product
+Gasoline classification,PASS,"Gasoline transaction rows: 24,962"
+Gasoline quantity adjustment,PASS,Gasoline quantities must equal original quantity / 1000
+Non-gasoline quantities,PASS,Non-gasoline quantities must remain unchanged
+Zero-quantity flags,PASS,Every zero-quantity flag must match the quantity value
+Zero-sales flags,PASS,Every zero-sales flag must match the sales value
+Positive discount flags,PASS,Positive discount flags must match retail discount values
+Unknown department standardization,PASS,Departments must not contain null or blank values
+Nonnegative sales,PASS,Sales values must not be negative
+Nonnegative quantities,PASS,Quantities must not be negative
+Essential field completeness,PASS,Essential transaction fields must not contain missing values

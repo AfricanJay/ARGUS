@@ -1,0 +1,60 @@
+ARGUS — PHASE 16 ADVANCED CUSTOMER ANALYTICS REPORT
+
+  Cohort age represents the number of weeks elapsed since a household's first observed purchase in the ARGUS dataset. 
+  Each household is assigned to a cohort based on its first recorded shopping week, and subsequent purchasing activity is measured 
+  relative to that starting point.
+  For example, a household first observed purchasing in week 10 has a cohort age of 0 in week 10, an age of 1 in week 11, 
+  and an age of 4 in week 14. This approach allows households that began shopping in different weeks to be compared at equivalent 
+  stages of their observed purchasing histories.
+  Retention is calculated as the percentage of eligible households that made at least one purchase at a particular cohort age. 
+  The analysis examines cohort ages 1, 4, 8, and 12 weeks to assess purchasing activity at different intervals.
+
+CUSTOMER OVERVIEW
+Unique households: 2,500
+Total baskets: 276,484
+Historical revenue: $8,057,463.08
+Average customer value: $3,222.99
+Median customer value: $2,157.75
+Average baskets per household: 110.59
+Repeat purchase rate: 99.88%
+
+REVENUE CONCENTRATION
+Top 10% household revenue share: 34.29%
+Top 20% household revenue share: 53.05%
+
+COHORT RETENTION
+ cohort_age  eligible_households  retained_households  weighted_retention_rate
+          1               2500.0               1300.0                   0.5200
+          4               2500.0               1311.0                   0.5244
+          8               2499.0               1333.0                   0.5334
+         12               2499.0               1336.0                   0.5346
+
+PURCHASE FREQUENCY
+purchase_frequency_group  households  total_revenue  avg_customer_value  household_share_pct
+                1 basket           3          67.19               22.40                 0.12
+             2–5 baskets          31        4816.07              155.36                 1.24
+            6–20 baskets         253      100987.09              399.16                10.12
+           21–50 baskets         559      645668.00             1155.04                22.36
+             51+ baskets        1654     7305924.73             4417.12                66.16
+
+CUSTOMER VALUE TIERS
+customer_value_tier  households    revenue  avg_customer_value  revenue_share_pct
+         Bottom 40%        1000  787373.01              787.37               9.77
+         Middle 30%         750 1893046.90             2524.06              23.49
+           Next 20%         500 2614032.22             5228.06              32.44
+            Top 10%         250 2763010.95            11052.04              34.29
+
+RECENT CUSTOMER ENGAGEMENT
+engagement_status  households  historical_revenue  avg_total_baskets  household_share_pct
+        Declining         834          3587772.23             147.01                33.36
+       Increasing         829          2804267.47             118.18                33.16
+Recently Inactive         509           668903.43              46.45                20.36
+           Stable         328           996519.95              98.37                13.12
+
+LIMITATIONS
+- Cohorts use first observed purchases, not verified acquisition dates.
+- Retention measures purchasing in specific subsequent weeks.
+- Historical customer value is not predictive lifetime value.
+- Revenue is not equivalent to profit or customer contribution margin.
+- Engagement classifications are descriptive rather than predictive.
+- Customer behavior outside the observed dataset is unavailable.
